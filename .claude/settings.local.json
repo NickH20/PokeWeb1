@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(claude skill:*)",
+      "Bash(gh api:*)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(npx uipro-cli:*)",
+      "Bash(inferencesh:*)",
+      "Bash(export PATH=\"$HOME/.local/bin:$PATH\")",
+      "Bash(python3:*)",
+      "Bash(py:*)",
+      "Bash(infsh app *)",
+      "Bash(curl -fsSL https://raw.githubusercontent.com/inference-sh/skills/refs/heads/main/cli-install.md)",
+      "Bash(curl -fsSL https://cli.inference.sh)",
+      "Bash(sh)",
+      "Bash(bash)",
+      "Bash(curl -fsSL https://dist.inference.sh/latest/infsh-windows-amd64.exe -o __TRACKED_VAR__/.local/bin/infsh.exe)",
+      "Bash(mkdir -p __TRACKED_VAR__/.local/bin)",
+      "Bash(curl -fsSL \"https://dist.inference.sh/latest/\")",
+      "Bash(curl -I \"https://dist.inference.sh/\")",
+      "Bash(curl -fsSL https://github.com/inference-sh/cli/releases/latest/download/infsh-windows-amd64.exe -L -o __TRACKED_VAR__/.local/bin/infsh.exe)",
+      "Bash(npm list *)",
+      "Bash(pip install *)",
+      "Bash(pip3 install *)",
+      "Bash(python -c \"import inferencesh; help\\(inferencesh.inference\\)\")",
+      "Bash(curl -L \"https://cloud.inference.sh/app/files/t/3jy63tfn/6t3q2mn0.png\" -o \"C:/Users/shaun/animated-website/cozy-pixel-cat.png\")"
+    ]
+  }
+}
